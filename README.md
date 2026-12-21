@@ -1,31 +1,16 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
-         alt="Waving hand animated gif"
-         height="45"
-         width="45" />, I'm Divyanshu</h1>
+<img src="assets/hello-light.svg#gh-light-mode-only" width="420" alt="yo! divyanshu here" />
+<img src="assets/hello-dark.svg#gh-dark-mode-only" width="420" alt="yo! divyanshu here" />
 
-❄ AI Research Engineer at Enkrypt AI.<br>
-❄ Working on Neural Machine Translation for Indic Language and Privacy-Preserving Generative Models.<br>
-❄ Diving deep into PETs in the context of NLP and Recommender Systems.
+I make AI systems efficient, secure and private, and find out what breaks when they are. AI Research Engineer at Anaconda.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=divyanshugit&label=Profile%20views&color=0e75b6&style=flat" alt="divyanshu" /> </p>
-<p>
-<a align= "center" href="https://github.com/divyanshugit">
-<img alt= "stats card" height="200px" width="400" src="https://github-readme-streak-stats.herokuapp.com/?user=divyanshugit&theme=radical">
-<img align="right" height="200px" width="400" src="https://github-readme-stats.vercel.app/api?username=divyanshugit&count_private=true&theme=radical&show_icons=true" />
-</p>
+**currently pondering**
+- understanding why and how models fail
+- [risks of coding agents](https://openreview.net/forum?id=390LUSipq0)
+- [safety in diffusion language models](https://dvynsh.org/project/temporal-diffusion-safety.html)
 
-<!-- ![Linkedin Follow](https://img.shields.io/badge/LinkedIn-15.5k-blue?style=social&logo=linkedin)
-![Twitter Follow](https://img.shields.io/twitter/follow/divyanshutwt?style=social)  -->
+**ongoing weekend hacks**
+- [spec-infer](https://github.com/divyanshugit/spec-infer): custom GPU inference engines and kernels in Metal 4 for ModernBERT, DeBERTa-v3, XLM-R and Qwen3
+- [spotter](https://github.com/divyanshugit/spotter): turns raw workout footage into a beat-synced montage, locally on a Mac, with Claude as the editor
+- [form](https://github.com/divyanshugit/form): a personal lifting log for iPhone (SwiftUI, Supabase, WHOOP)
 
- - 📫 How to reach me **kumardivy1999@gmail.com**
-<br><br>
-<hr>
-
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://twitter.com/divyanshutwt" target="blank"><img align="center" src="https://img.icons8.com/cute-clipart/64/000000/twitter.png" alt="divyanshutwt" height="50" width="50" /></a> &nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/divyanshuusingh/" target="blank"><img align="center" src="https://img.icons8.com/cute-clipart/64/000000/linkedin.png" alt="Divyanshu Kumar" height="50" width="50" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://instagram.com/ig_divyanshuusingh" target="blank"><img align="center" src="https://img.icons8.com/cute-clipart/64/000000/instagram-new.png" alt="ig_divyanshusingh" height="50" width="50" /></a>
-</p>
-
-<hr>
+papers and writing at [dvynsh.org](https://dvynsh.org) · [scholar](https://scholar.google.com/citations?user=KdLbMkYAAAAJ&hl=en) · [x](https://x.com/divyanshutwt) · [linkedin](https://www.linkedin.com/in/divyanshuusingh/)
